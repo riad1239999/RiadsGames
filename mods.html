@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>RiadGames - Mods</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <style>
+    body {
+      background-color: darkslateblue;
+      color: white;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .separator {
+      height: 3px;
+      background-color: black;
+      margin: 20px auto;
+      max-width: 90%;
+    }
+
+    .mod-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .mod-card {
+      background-color: #1b1f24;
+      padding: 10px;
+      border-radius: 12px;
+      width: 200px;
+      text-align: center;
+      color: white;
+      text-decoration: none;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .mod-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .mod-card:hover {
+      background-color: #5a4ddf;
+      transform: translateY(-5px);
+    }
+
+    .my-button {
+      background-color: #5a4ddf;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      padding: 10px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      margin: 0 5px;
+    }
+
+    .my-button:hover {
+      background-color: #7a6fff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <img src="images/logo.jpg" alt="RiadGames Logo" style="display:block; margin: 20px auto; width:250px; height:auto;">
+
+  <div style="text-align:center; margin-bottom:20px;">
+    <a href="index.html">
+      <button class="my-button">Back to Home</button>
+    </a>
+  </div>
+
+  <h1 style="text-align:center; margin-top: 20px;">Mods</h1>
+
+  <div class="separator"></div>
+
+  <div class="mod-grid">
+    <a href="mods/mod2.html" class="mod-card">
+      <img src="images/mod2.jpg" alt="RiadsAmazingMod2">
+      <h4>RiadsAmazingMod2</h4>
+    </a>
+  </div>
+
+</body>
+</html>

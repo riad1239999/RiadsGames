@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Bloky - RiadGames</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body style="background-color: darkslateblue; color: white; font-family: 'Inter', sans-serif;">
+
+  <!-- Logo and Gameplay Side by Side -->
+  <div style="display:flex; justify-content:center; align-items:center; gap:40px; margin-top:30px; flex-wrap:wrap;">
+    <img src="images/game3.jpg" alt="Bloky Logo" style="width:350px; height:auto; border-radius:12px;">
+
+    <div>
+      <h3 style="text-align:center;">Gameplay Footage</h3>
+      <iframe width="560" height="315"
+              src="https://www.youtube.com/embed/Prf-M8_xNkY"
+              title="Gameplay Video" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+  <!-- Game Title -->
+  <h1 style="text-align:center; margin-top: 20px;">Bloky</h1>
+
+  <!-- Game Description -->
+  <div style="max-width: 800px; margin: 30px auto; font-size:18px; line-height:1.5; background:#1b1f24; padding:20px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">
+    <p>
+      Welcome to <strong>Bloky</strong>! Bloky is a little game where you are a Blue Block and you have to jump through platforms and avoid the acid from the ground but if you touch the acid you will die, so avoid the acid!
+    </p>
+    <p>
+      This game is made by Riad Achour.
+    </p>
+    <p>
+      Download the game now and start playing right away!
+    </p>
+  </div>
+
+  <!-- Download Button -->
+  <div style="text-align:center; margin-bottom: 50px;">
+    <a href="gamefiles/bloky.zip" class="downloadBtn">
+      <button class="my-button" style="font-size:20px; padding:15px 40px;">Download Game</button>
+    </a>
+  </div>
+
+  <!-- Back to Home Button -->
+  <div style="text-align:center; margin-bottom: 50px;">
+    <a href="index.html">
+      <button class="my-button" style="font-size:16px; padding:10px 30px;">Back to Home</button>
+    </a>
+  </div>
+
+  <script>
+    // Personal download counter
+    document.querySelectorAll('.downloadBtn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault(); // stop default download temporarily
+
+        // increment personal download counter
+        let downloads = parseInt(localStorage.getItem('personalDownloads')) || 0;
+        downloads++;
+        localStorage.setItem('personalDownloads', downloads);
+
+        // start the download
+        const link = document.createElement('a');
+        link.href = btn.href;
+        link.download = '';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      });
+    });
+  </script>
+
+</body>
+</html>

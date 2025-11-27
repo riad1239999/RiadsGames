@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Your Downloads - RiadGames</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body style="background-color: darkslateblue; color: white; font-family: 'Inter', sans-serif; text-align:center;">
+
+  <h1>Your Downloads</h1>
+  <p id="downloadCount">You have downloaded: 0 games</p>
+
+  <a href="index.html">
+    <button class="my-button">Back to Home</button>
+  </a>
+
+  <script>
+    const countEl = document.getElementById('downloadCount');
+    const downloads = parseInt(localStorage.getItem('personalDownloads')) || 0;
+    countEl.textContent = 'You have downloaded: ' + downloads + ' games';
+  </script>
+
+</body>
+</html>
